@@ -1,0 +1,11 @@
+alembic
+alembic-postgresql-enum
+alembic_utils
+azure-identity
+azure-mgmt-storage
+azure-storage-blob
+azure-communication-email
+psycopg2-binary==2.9.10
+pytest
+python-dotenv
+watermarking @ git+https://github.com/AI-READI/watermark-library@v1.2.2-year-3

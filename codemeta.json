@@ -4,13 +4,13 @@
     "license": "https://spdx.org/licenses/MIT",
     "codeRepository": "https://github.com/AI-READI/template",
     "dateCreated": "2022-11-28",
-    "dateModified": "2022-11-28",
+    "dateModified": "2025-12-12",
     "downloadUrl": "https://github.com/AI-READI/template",
     "issueTracker": "https://github.com/AI-READI/template/issues",
-    "name": "AI-READI Template",
+    "name": "AI-READI Watermarking Pipeline",
     "version": "0.0.1",
     "identifier": "https://doi.org/10.5281/zenodo.7373697",
-    "description": "A sample template for AI-READI projects",
+    "description": "a Python pipeline for applying watermarks to the AI-READI dataset based on file type.",
     "applicationCategory": "Scientific",
     "funding": "1OT2OD032644",
     "developmentStatus": "active",
@@ -25,32 +25,11 @@
         "project"
     ],
     "programmingLanguage": [
-        "JavaScript",
-        "CSS"
+        "Python",
+        "Shell"
     ],
     "relatedLink": [
         "https://github.com/AI-READI"
     ],
-    "author": [
-        {
-            "@type": "Person",
-            "givenName": "Sanjay",
-            "familyName": "Soundarajan",
-            "email": "ssoundarajan@calmi2.org",
-            "affiliation": {
-                "@type": "Organization",
-                "name": "FAIR Data Innovations Hub"
-            }
-        },
-        {
-            "@type": "Person",
-            "givenName": "Bhavesh",
-            "familyName": "Patel",
-            "email": "bpatel@calmi2.org",
-            "affiliation": {
-                "@type": "Organization",
-                "name": "FAIR Data Innovations Hub"
-            }
-        }
-    ]
+    "author": []
 }
