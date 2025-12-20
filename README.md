@@ -19,9 +19,6 @@ A publication copy of the AI-READI Watermarking Pipeline.
 <br />
 
 <p>
-  <a href="https://github.com/AI-READI/aireadi-watermarking-pipeline-publication/graphs/contributors">
-    <img src="https://img.shields.io/github/contributors/AI-READI/template.svg?style=flat-square" alt="contributors" />
-  </a>
   <a href="https://github.com/AI-READI/aireadi-watermarking-pipeline-publication/stargazers">
     <img src="https://img.shields.io/github/stars/AI-READI/template.svg?style=flat-square" alt="stars" />
   </a>
